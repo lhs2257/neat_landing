@@ -4,7 +4,7 @@
 
 ## 배포 URL
 
-> Vercel 배포 완료 후 URL을 여기에 기재합니다.
+https://neat-landing-ten.vercel.app/
 
 ## 프로젝트 소개
 
